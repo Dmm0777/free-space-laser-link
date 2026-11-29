@@ -7,6 +7,9 @@ The system is shown below.
 
 <img width="2106" height="1178" alt="image" src="https://github.com/user-attachments/assets/5ab3e5d3-edb8-49b5-aa5f-3a793f808575" />
 
+Results from a 1kHz test signal:
+<img width="2182" height="1220" alt="image" src="https://github.com/user-attachments/assets/4209ec82-b1cd-4d67-8666-7f4b0af7ada9" />
+
 Contributors:
 
 Ayden Edwards
